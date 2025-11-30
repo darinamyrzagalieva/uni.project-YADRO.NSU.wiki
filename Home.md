@@ -8,8 +8,12 @@ Team “заполнить”:
 [имя 4](ссылка)
 [имя 5](ссылка)
 
+***
+
 Meetings:
 
 Weekly Customer Meeting: Monday 14:30 – 15:30.
 Weekly Mentor Meeting: Thursday 10:30 - 11:00.
 
+
+***
