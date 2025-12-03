@@ -10,7 +10,6 @@ Welcome to the uni.project-spring.2026 wiki!
 
 **Meetings:**  
 Weekly Customer Meeting: Monday 14:30 – 15:30.  
-Weekly Mentor Meeting: Thursday 10:30 - 11:00.
 
 **Information about project:**
 
