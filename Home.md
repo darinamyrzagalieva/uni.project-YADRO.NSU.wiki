@@ -9,7 +9,7 @@ Welcome to the uni.project-spring.2026 wiki!
 [имя 5](ссылка)
 
 **Meetings:**  
-Weekly Customer Meeting: Monday 14:30 – 15:30.  
+Weekly Customer Meeting: [Monday 14:30 – 15:30]  
 
 **Information about project:**
 
